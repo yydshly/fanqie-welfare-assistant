@@ -1,0 +1,17 @@
+__pycache__/
+.pytest_cache/
+.venv/
+*.py[cod]
+.env
+.env.*
+adbkey*
+/runtime/
+/adb/
+/build/
+/dist/
+*.exe
+*.dll
+*.whl
+*.zip
+*.zip.sha256
+*.log
